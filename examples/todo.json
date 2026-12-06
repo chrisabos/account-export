@@ -1,0 +1,42 @@
+{
+  "title": "Sunday 6 Dec",
+  "date": "2026-12-06",
+  "generatedAt": "2026-12-06T14:30:00Z",
+  "sections": [
+    {
+      "name": "Farm run (25 min)",
+      "items": [
+        {"id": "herb-falador", "text": "Falador herb patch", "detail": "Harvest, compost, replant. Explorer's ring or Falador teleport.", "location": {"x": 3058, "y": 3311, "plane": 0, "label": "Falador herb patch"}},
+        {"id": "herb-catherby", "text": "Catherby herb patch", "detail": "Camelot teleport and run east.", "location": {"x": 2813, "y": 3463, "plane": 0, "label": "Catherby herb patch"}},
+        {"id": "herb-ardougne", "text": "Ardougne herb patch", "detail": "Ardougne cloak or Ardougne teleport.", "location": {"x": 2670, "y": 3374, "plane": 0, "label": "Ardougne herb patch"}},
+        {"id": "herb-morytania", "text": "Morytania herb patch", "detail": "Ectophial, then run west.", "location": {"x": 3605, "y": 3529, "plane": 0, "label": "Port Phasmatys herb patch"}},
+        {"id": "herb-hosidius", "text": "Hosidius herb patch", "detail": "Xeric's talisman or Kourend teleport.", "location": {"x": 1738, "y": 3550, "plane": 0, "label": "Hosidius herb patch"}},
+        {"id": "tree-lumbridge", "text": "Lumbridge tree patch", "detail": "Pay the gardener, plant, protect.", "location": {"x": 3193, "y": 3231, "plane": 0, "label": "Lumbridge tree patch"}},
+        {"id": "tree-falador", "text": "Falador tree patch", "location": {"x": 3004, "y": 3373, "plane": 0, "label": "Falador park tree patch"}},
+        {"id": "tree-taverley", "text": "Taverley tree patch", "location": {"x": 2936, "y": 3438, "plane": 0, "label": "Taverley tree patch"}},
+        {"id": "tree-varrock", "text": "Varrock tree patch", "location": {"x": 3229, "y": 3459, "plane": 0, "label": "Varrock castle tree patch"}},
+        {"id": "tree-gnome", "text": "Gnome Stronghold tree patch", "location": {"x": 2436, "y": 3415, "plane": 0, "label": "Gnome Stronghold tree patch"}},
+        {"id": "birdhouses", "text": "Fossil Island birdhouses", "detail": "Digsite pendant to Fossil Island, rebuild all four."}
+      ]
+    },
+    {
+      "name": "Slayer (50 min)",
+      "items": [
+        {"id": "slayer-task", "text": "Finish or get a task from Konar", "detail": "Konar gives the brimstone keys. Use Nieve if the task is far off.", "location": {"x": 1311, "y": 3807, "plane": 0, "label": "Konar, Mount Karuulm"}},
+        {"id": "slayer-nieve", "text": "Backup: Nieve", "location": {"x": 2432, "y": 3424, "plane": 0, "label": "Nieve, Gnome Stronghold"}}
+      ]
+    },
+    {
+      "name": "Sunday quests (30 min)",
+      "items": [
+        {"id": "quest-kings-ransom", "text": "Work toward King's Ransom", "detail": "Unlocks Knight Waves and Piety. Piety still needs 70 Prayer and 70 Defence to use."}
+      ]
+    },
+    {
+      "name": "Wind down (15 min)",
+      "items": [
+        {"id": "alch", "text": "High alch while you plan tomorrow", "detail": "Pick items from the bank export with the best alch value."}
+      ]
+    }
+  ]
+}
