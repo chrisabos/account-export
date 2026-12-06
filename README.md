@@ -16,11 +16,16 @@ with a **Go** button per task that asks the Shortest Path plugin to draw the rou
 - To-do progress: which items on today's list you ticked
 
 ## Install (developer mode, since it is not on the Plugin Hub)
-1. Install a Java 11+ JDK (for example Temurin 17) and IntelliJ IDEA Community, or just use a terminal.
+1. Install **Java 17** (Temurin 17 JDK). Newer versions such as Java 24 fail with a Gradle error.
+   If you have several Javas, make sure `JAVA_HOME` points at the 17 install
+   (check with `java -version` in a new command window).
 2. In this folder run `./gradlew run` (Windows: `gradlew.bat run`). RuneLite opens in developer
    mode with Account Export loaded.
-3. Sign in with RuneLite's own Jagex account panel (the official dev flow): click the Jagex icon in
-   the sidebar, **Add Jagex Account**, finish the Jagex login window, pick your character, **Play Now**.
+3. Sign in with RuneLite's own Jagex account panel (the official dev flow, RuneLite 1.13.9+): in the
+   right-hand sidebar hover the icons near the top for the one called **Jagex Accounts** (if the
+   sidebar is hidden, press Ctrl+F11 or click the small arrow on the right edge). Click
+   **Add Jagex Account**, finish the Jagex login window, pick your character, **Play Now**.
+   You do not go through the Jagex Launcher at all for the dev client.
    Do not use the old `--insecure-write-credentials` trick; if a `~/.runelite/credentials.properties`
    file exists, delete it.
 4. Install **Shortest Path** from the Plugin Hub in that client.
